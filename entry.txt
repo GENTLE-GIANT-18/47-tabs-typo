@@ -1,0 +1,1 @@
+I opened 47 tabs because the typo was in the docs, the docs were in a PDF, the PDF was in a repo, and the repo was in another tab.
